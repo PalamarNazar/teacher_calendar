@@ -1,0 +1,1 @@
+export type InitialView = "day" | "3days" | "week"
